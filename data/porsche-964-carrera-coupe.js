@@ -18,7 +18,7 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
   },
 
   meta: {
-    lastUpdate: "2026-12-01",
+    lastUpdate: "2026-12-02",
     fx: { EURUSD: 1.15, GBPUSD: 1.30 }
   },
 
@@ -299,7 +299,9 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
     { date: "2026-11", my: 1992, body: "Cabriolet C4", km: 136000, country: "IT", price: 78500, currency: "EUR", seller: "Faldi Motors Srl (Firenze)", sourceId: "autoscout24", addedOn: "2026-11-26" },
     { date: "2026-11", my: 1990, body: "Coupé C4", km: 107100, country: "BE", price: 109950, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-4/1990/472588", addedOn: "2026-11-28" },
     { date: "2026-12", my: 1992, body: "Cabriolet C4", km: 105500, country: "IT", price: 113850, currency: "EUR", seller: "Magni & Carnevale Motors Srl (Sesto San Giovanni)", sourceId: "autoscout24", addedOn: "2026-12-01" },
-    { date: "2026-12", my: 1994, body: "Coupé", km: 115800, country: "DE", price: 470000, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-turbo-3-6/1994/472774", note: "speciale: Turbo 3.6", outlier: true, addedOn: "2026-12-01" }
+    { date: "2026-12", my: 1994, body: "Coupé", km: 115800, country: "DE", price: 470000, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-turbo-3-6/1994/472774", note: "speciale: Turbo 3.6", outlier: true, addedOn: "2026-12-01" },
+    { date: "2026-12", my: 1990, body: "Coupé", km: 135900, country: "IT", price: 115000, currency: "EUR", seller: "privato", sourceId: "autoscout24", note: "stessa auto di un annuncio già censito a 110.000 €: prezzo variato", addedOn: "2026-12-02" },
+    { date: "2026-12", my: 1993, body: "Speedster", km: 64200, country: "IT", price: 198000, currency: "EUR", seller: "Le Speciali srl (Maranello)", sourceId: "autoscout24", note: "speciale: Speedster", outlier: true, addedOn: "2026-12-02" }
   ],
 
   sources: [
