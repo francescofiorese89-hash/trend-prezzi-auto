@@ -18,7 +18,7 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
   },
 
   meta: {
-    lastUpdate: "2026-12-02",
+    lastUpdate: "2026-12-03",
     fx: { EURUSD: 1.15, GBPUSD: 1.30 }
   },
 
@@ -301,7 +301,10 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
     { date: "2026-12", my: 1992, body: "Cabriolet C4", km: 105500, country: "IT", price: 113850, currency: "EUR", seller: "Magni & Carnevale Motors Srl (Sesto San Giovanni)", sourceId: "autoscout24", addedOn: "2026-12-01" },
     { date: "2026-12", my: 1994, body: "Coupé", km: 115800, country: "DE", price: 470000, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-turbo-3-6/1994/472774", note: "speciale: Turbo 3.6", outlier: true, addedOn: "2026-12-01" },
     { date: "2026-12", my: 1990, body: "Coupé", km: 135900, country: "IT", price: 115000, currency: "EUR", seller: "privato", sourceId: "autoscout24", note: "stessa auto di un annuncio già censito a 110.000 €: prezzo variato", addedOn: "2026-12-02" },
-    { date: "2026-12", my: 1993, body: "Speedster", km: 64200, country: "IT", price: 198000, currency: "EUR", seller: "Le Speciali srl (Maranello)", sourceId: "autoscout24", note: "speciale: Speedster", outlier: true, addedOn: "2026-12-02" }
+    { date: "2026-12", my: 1993, body: "Speedster", km: 64200, country: "IT", price: 198000, currency: "EUR", seller: "Le Speciali srl (Maranello)", sourceId: "autoscout24", note: "speciale: Speedster", outlier: true, addedOn: "2026-12-02" },
+    { date: "2026-12", my: 1990, body: "Cabriolet C2", km: 135000, country: "BE", price: 88000, currency: "EUR", seller: "RSC Automobile (dealer)", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1990/472854", note: "scheda con 139.408 mi ma descrizione «poco meno di 135.000 km»: dato incoerente", addedOn: "2026-12-03" },
+    { date: "2026-12", my: 1992, body: "Coupé C2", km: 135000, country: "BE", price: 114950, currency: "EUR", seller: "RSC Automobile (dealer)", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1992/472852", note: "scheda con 135.000 mi ma descrizione «oltre 135.000 km»: dato incoerente", addedOn: "2026-12-03" },
+    { date: "2026-12", my: 1991, body: "n/d", km: 113000, country: "IT", price: 240000, currency: "EUR", seller: "privato (Torino)", sourceId: "autoscout24", note: "prezzo molto alto per una 964 con 113.000 km: verificare allestimento", outlier: true, addedOn: "2026-12-03" }
   ],
 
   sources: [
