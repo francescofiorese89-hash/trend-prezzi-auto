@@ -18,7 +18,7 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
   },
 
   meta: {
-    lastUpdate: "2026-12-03",
+    lastUpdate: "2026-12-04",
     fx: { EURUSD: 1.15, GBPUSD: 1.30 }
   },
 
@@ -304,7 +304,8 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
     { date: "2026-12", my: 1993, body: "Speedster", km: 64200, country: "IT", price: 198000, currency: "EUR", seller: "Le Speciali srl (Maranello)", sourceId: "autoscout24", note: "speciale: Speedster", outlier: true, addedOn: "2026-12-02" },
     { date: "2026-12", my: 1990, body: "Cabriolet C2", km: 135000, country: "BE", price: 88000, currency: "EUR", seller: "RSC Automobile (dealer)", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1990/472854", note: "scheda con 139.408 mi ma descrizione «poco meno di 135.000 km»: dato incoerente", addedOn: "2026-12-03" },
     { date: "2026-12", my: 1992, body: "Coupé C2", km: 135000, country: "BE", price: 114950, currency: "EUR", seller: "RSC Automobile (dealer)", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1992/472852", note: "scheda con 135.000 mi ma descrizione «oltre 135.000 km»: dato incoerente", addedOn: "2026-12-03" },
-    { date: "2026-12", my: 1991, body: "n/d", km: 113000, country: "IT", price: 240000, currency: "EUR", seller: "privato (Torino)", sourceId: "autoscout24", note: "prezzo molto alto per una 964 con 113.000 km: verificare allestimento", outlier: true, addedOn: "2026-12-03" }
+    { date: "2026-12", my: 1991, body: "n/d", km: 113000, country: "IT", price: 240000, currency: "EUR", seller: "privato (Torino)", sourceId: "autoscout24", note: "prezzo molto alto per una 964 con 113.000 km: verificare allestimento", outlier: true, addedOn: "2026-12-03" },
+    { date: "2026-12", my: 1991, body: "Coupé C4", km: null, country: "IT", price: 88900, currency: "EUR", seller: "privato (Treviso)", sourceId: "autoscout24", note: "annuncio con km dichiarati 1: dato non attendibile, km omessi", outlier: true, addedOn: "2026-12-04" }
   ],
 
   sources: [
