@@ -18,7 +18,7 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
   },
 
   meta: {
-    lastUpdate: "2026-12-05",
+    lastUpdate: "2026-12-07",
     fx: { EURUSD: 1.15, GBPUSD: 1.30 }
   },
 
@@ -306,7 +306,9 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
     { date: "2026-12", my: 1992, body: "Coupé C2", km: 135000, country: "BE", price: 114950, currency: "EUR", seller: "RSC Automobile (dealer)", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1992/472852", note: "scheda con 135.000 mi ma descrizione «oltre 135.000 km»: dato incoerente", addedOn: "2026-12-03" },
     { date: "2026-12", my: 1991, body: "n/d", km: 113000, country: "IT", price: 240000, currency: "EUR", seller: "privato (Torino)", sourceId: "autoscout24", note: "prezzo molto alto per una 964 con 113.000 km: verificare allestimento", outlier: true, addedOn: "2026-12-03" },
     { date: "2026-12", my: 1991, body: "Coupé C4", km: null, country: "IT", price: 88900, currency: "EUR", seller: "privato (Treviso)", sourceId: "autoscout24", note: "annuncio con km dichiarati 1: dato non attendibile, km omessi", outlier: true, addedOn: "2026-12-04" },
-    { date: "2026-12", my: 1992, body: "Coupé", km: 10500, country: "IT", price: 380000, currency: "EUR", seller: "Autovergiate F.lli Rossi Srl (Vergiate)", sourceId: "autoscout24", note: "speciale: Carrera RS, un solo proprietario, km molto bassi", outlier: true, addedOn: "2026-12-05" }
+    { date: "2026-12", my: 1992, body: "Coupé", km: 10500, country: "IT", price: 380000, currency: "EUR", seller: "Autovergiate F.lli Rossi Srl (Vergiate)", sourceId: "autoscout24", note: "speciale: Carrera RS, un solo proprietario, km molto bassi", outlier: true, addedOn: "2026-12-05" },
+    { date: "2026-12", my: 1992, body: "Cabriolet C2", km: 169400, country: "DE", price: 77900, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1992/464376", addedOn: "2026-12-07" },
+    { date: "2026-12", my: 1990, body: "Cabriolet C2", km: 201000, country: "DE", price: 69000, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1990/448592", addedOn: "2026-12-07" }
   ],
 
   sources: [
