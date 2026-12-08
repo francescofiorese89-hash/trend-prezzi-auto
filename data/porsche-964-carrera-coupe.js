@@ -18,7 +18,7 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
   },
 
   meta: {
-    lastUpdate: "2026-12-07",
+    lastUpdate: "2026-12-08",
     fx: { EURUSD: 1.15, GBPUSD: 1.30 }
   },
 
@@ -308,7 +308,9 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
     { date: "2026-12", my: 1991, body: "Coupé C4", km: null, country: "IT", price: 88900, currency: "EUR", seller: "privato (Treviso)", sourceId: "autoscout24", note: "annuncio con km dichiarati 1: dato non attendibile, km omessi", outlier: true, addedOn: "2026-12-04" },
     { date: "2026-12", my: 1992, body: "Coupé", km: 10500, country: "IT", price: 380000, currency: "EUR", seller: "Autovergiate F.lli Rossi Srl (Vergiate)", sourceId: "autoscout24", note: "speciale: Carrera RS, un solo proprietario, km molto bassi", outlier: true, addedOn: "2026-12-05" },
     { date: "2026-12", my: 1992, body: "Cabriolet C2", km: 169400, country: "DE", price: 77900, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1992/464376", addedOn: "2026-12-07" },
-    { date: "2026-12", my: 1990, body: "Cabriolet C2", km: 201000, country: "DE", price: 69000, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1990/448592", addedOn: "2026-12-07" }
+    { date: "2026-12", my: 1990, body: "Cabriolet C2", km: 201000, country: "DE", price: 69000, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1990/448592", addedOn: "2026-12-07" },
+    { date: "2026-12", my: 1990, body: "Cabriolet C4", km: 157100, country: "NL", price: 89950, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-4/1990/473132", addedOn: "2026-12-08" },
+    { date: "2026-12", my: 1993, body: "Speedster", km: 49300, country: "NL", price: 199500, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-speedster/1993/466407", note: "speciale: Speedster", outlier: true, addedOn: "2026-12-08" }
   ],
 
   sources: [
