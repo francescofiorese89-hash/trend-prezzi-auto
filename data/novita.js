@@ -66,6 +66,4 @@ window.CAR_NEWS = [
   {"date":"2026-11-10","modelId":"porsche-930-turbo-1985-1989","summary":"0 nuove auto su 25 annunci controllati (fonti: Classic Trader pagine 1-2, AutoScout24.it; classic.com non controllato)","items":[]},
   {"date":"2026-11-09","modelId":"porsche-964-carrera-coupe-1989-1994","summary":"0 nuove auto su 86 annunci controllati (fonti: Classic Trader pagine 1-3, AutoScout24.it pagine 1-3; classic.com non controllato)","items":[]},
   {"date":"2026-11-09","modelId":"porsche-930-turbo-1985-1989","summary":"0 nuove auto su 34 annunci controllati (fonti: Classic Trader pagine 1-2, AutoScout24.it; classic.com non controllato)","items":[]},
-  {"date":"2026-11-08","modelId":"porsche-964-carrera-coupe-1989-1994","summary":"0 nuove auto su 85 annunci controllati (fonti: Classic Trader pagine 1-3, AutoScout24.it pagine 1-3; classic.com non controllato)","items":[]},
-  {"date":"2026-11-08","modelId":"porsche-930-turbo-1985-1989","summary":"0 nuove auto su 34 annunci controllati (fonti: Classic Trader pagine 1-2, AutoScout24.it; classic.com non controllato)","items":[]}
 ];
