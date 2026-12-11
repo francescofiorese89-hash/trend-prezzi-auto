@@ -19,7 +19,7 @@ window.CAR_MODELS["porsche-930-turbo-1985-1989"] = {
   },
 
   meta: {
-    lastUpdate: "2026-12-09",
+    lastUpdate: "2026-12-11",
     // Cambi indicativi usati SOLO per la colonna/vista convertita (modificabili dall'interfaccia).
     fx: { EURUSD: 1.15, GBPUSD: 1.30 }
   },
@@ -277,7 +277,9 @@ window.CAR_MODELS["porsche-930-turbo-1985-1989"] = {
     { date: "2026-10", my: 1989, body: "Cabriolet", km: 47683, country: "NL", price: 124995, currency: "EUR", seller: "The Collectables (Heteren)", sourceId: "autoscout24", note: "stessa auto già registrata a 129.995 €: prezzo ridotto", addedOn: "2026-10-27" },
     { date: "2026-11", my: 1986, body: "Coupé", km: 82000, country: "ES", price: 197000, currency: "EUR", seller: "ESCUDARI GT (Madrid)", sourceId: "autoscout24", addedOn: "2026-11-04" },
     { date: "2026-11", my: 1988, body: "Coupé", km: 201750, country: "DE", price: 226911, currency: "EUR", seller: "Porsche Zentrum Karlsruhe (Ettlingen)", sourceId: "autoscout24", note: "stessa auto già registrata a 229.911 €: prezzo ridotto", addedOn: "2026-11-23" },
-    { date: "2026-12", my: 1987, body: "Coupé", km: 52835, country: "NL", price: 199930, currency: "EUR", seller: "Autobedrijf John van der Rijt (dealer)", sourceId: "autoscout24", addedOn: "2026-12-04" }
+    { date: "2026-12", my: 1987, body: "Coupé", km: 52835, country: "NL", price: 199930, currency: "EUR", seller: "Autobedrijf John van der Rijt (dealer)", sourceId: "autoscout24", addedOn: "2026-12-04" },
+    { date: "2026-12", my: 1987, body: "Coupé", km: 66000, country: "DE", price: 199000, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-turbo-3-3/1987/442685", note: "numeri di telaio e motore corrispondenti", addedOn: "2026-12-11" },
+    { date: "2026-12", my: 1988, body: "Coupé", km: 201750, country: "DE", price: 223450, currency: "EUR", seller: "Porsche Zentrum Karlsruhe (Ettlingen)", sourceId: "autoscout24", note: "stessa auto già registrata a 226.911 €: prezzo ridotto", addedOn: "2026-12-11" }
   ],
 
   sources: [
