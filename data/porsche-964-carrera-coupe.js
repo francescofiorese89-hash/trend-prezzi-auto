@@ -18,7 +18,7 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
   },
 
   meta: {
-    lastUpdate: "2026-12-12",
+    lastUpdate: "2026-12-14",
     fx: { EURUSD: 1.15, GBPUSD: 1.30 }
   },
 
@@ -313,7 +313,8 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
     { date: "2026-12", my: 1993, body: "Speedster", km: 49300, country: "NL", price: 199500, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-speedster/1993/466407", note: "speciale: Speedster", outlier: true, addedOn: "2026-12-08" },
     { date: "2026-12", my: 1992, body: "Coupé", km: 39300, country: "DE", price: 265500, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-rs/1992/473757", note: "speciale: Carrera RS", outlier: true, addedOn: "2026-12-11" },
     { date: "2026-12", my: 1993, body: "Coupé C2", km: 115600, country: "DK", price: 119900, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1993/473368", addedOn: "2026-12-11" },
-    { date: "2026-12", my: 1990, body: "Cabriolet", km: 121500, country: "IT", price: 84900, currency: "EUR", seller: "Madame Garage (Loreggia, PD)", sourceId: "autoscout24", addedOn: "2026-12-12" }
+    { date: "2026-12", my: 1990, body: "Cabriolet", km: 121500, country: "IT", price: 84900, currency: "EUR", seller: "Madame Garage (Loreggia, PD)", sourceId: "autoscout24", addedOn: "2026-12-12" },
+    { date: "2026-12", my: 1989, body: "Coupé C2", km: 81000, country: "FR", price: 74990, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1989/450681", note: "descritta come 3.2i G50: probabile 911 Carrera 3.2, non 964; prezzo non confrontabile", outlier: true, addedOn: "2026-12-14" }
   ],
 
   sources: [
