@@ -18,7 +18,7 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
   },
 
   meta: {
-    lastUpdate: "2026-12-16",
+    lastUpdate: "2026-12-18",
     fx: { EURUSD: 1.15, GBPUSD: 1.30 }
   },
 
@@ -315,7 +315,8 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
     { date: "2026-12", my: 1993, body: "Coupé C2", km: 115600, country: "DK", price: 119900, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1993/473368", addedOn: "2026-12-11" },
     { date: "2026-12", my: 1990, body: "Cabriolet", km: 121500, country: "IT", price: 84900, currency: "EUR", seller: "Madame Garage (Loreggia, PD)", sourceId: "autoscout24", addedOn: "2026-12-12" },
     { date: "2026-12", my: 1989, body: "Coupé C2", km: 81000, country: "FR", price: 74990, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1989/450681", note: "descritta come 3.2i G50: probabile 911 Carrera 3.2, non 964; prezzo non confrontabile", outlier: true, addedOn: "2026-12-14" },
-    { date: "2026-12", my: 1993, body: "Cabriolet C2", km: 199900, country: "DE", price: 89964, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1993/474070", addedOn: "2026-12-15" }
+    { date: "2026-12", my: 1993, body: "Cabriolet C2", km: 199900, country: "DE", price: 89964, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1993/474070", addedOn: "2026-12-15" },
+    { date: "2026-12", my: 1992, body: "Targa", km: 77000, country: "IT", price: 84000, currency: "EUR", seller: "privato (Napoli)", sourceId: "autoscout24", addedOn: "2026-12-18" }
   ],
 
   sources: [
