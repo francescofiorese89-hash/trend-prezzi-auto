@@ -18,7 +18,7 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
   },
 
   meta: {
-    lastUpdate: "2026-12-20",
+    lastUpdate: "2026-12-21",
     fx: { EURUSD: 1.15, GBPUSD: 1.30 }
   },
 
@@ -316,7 +316,11 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
     { date: "2026-12", my: 1990, body: "Cabriolet", km: 121500, country: "IT", price: 84900, currency: "EUR", seller: "Madame Garage (Loreggia, PD)", sourceId: "autoscout24", addedOn: "2026-12-12" },
     { date: "2026-12", my: 1989, body: "Coupé C2", km: 81000, country: "FR", price: 74990, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1989/450681", note: "descritta come 3.2i G50: probabile 911 Carrera 3.2, non 964; prezzo non confrontabile", outlier: true, addedOn: "2026-12-14" },
     { date: "2026-12", my: 1993, body: "Cabriolet C2", km: 199900, country: "DE", price: 89964, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1993/474070", addedOn: "2026-12-15" },
-    { date: "2026-12", my: 1992, body: "Targa", km: 77000, country: "IT", price: 84000, currency: "EUR", seller: "privato (Napoli)", sourceId: "autoscout24", addedOn: "2026-12-18" }
+    { date: "2026-12", my: 1992, body: "Targa", km: 77000, country: "IT", price: 84000, currency: "EUR", seller: "privato (Napoli)", sourceId: "autoscout24", addedOn: "2026-12-18" },
+    { date: "2026-12", my: 1991, body: "Cabriolet C4", km: 12000, country: "IT", price: 145000, currency: "EUR", seller: "privato (Palermo)", sourceId: "autoscout24", addedOn: "2026-12-21" },
+    { date: "2026-12", my: 1992, body: "Cabriolet C2", km: 119000, country: "IT", price: 115000, currency: "EUR", seller: "privato (Grosseto)", sourceId: "autoscout24", note: "Tiptronic", addedOn: "2026-12-21" },
+    { date: "2026-12", my: 1991, body: "Cabriolet C4", km: 130000, country: "IT", price: 72500, currency: "EUR", seller: "Special Car di Cimicchi Stefano (Villafranca di Verona, VR)", sourceId: "autoscout24", note: "versione italiana, cambio manuale", addedOn: "2026-12-21" },
+    { date: "2026-12", my: 1990, body: "Cabriolet C2", km: 224300, country: "BE", price: 88000, currency: "EUR", seller: "n/d", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1990/472854", note: "km originali dichiarati in miglia (139.408 mi)", addedOn: "2026-12-21" },
   ],
 
   sources: [
