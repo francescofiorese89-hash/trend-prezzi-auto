@@ -18,7 +18,7 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
   },
 
   meta: {
-    lastUpdate: "2026-12-21",
+    lastUpdate: "2026-12-23",
     fx: { EURUSD: 1.15, GBPUSD: 1.30 }
   },
 
@@ -321,6 +321,7 @@ window.CAR_MODELS["porsche-964-carrera-coupe-1989-1994"] = {
     { date: "2026-12", my: 1992, body: "Cabriolet C2", km: 119000, country: "IT", price: 115000, currency: "EUR", seller: "privato (Grosseto)", sourceId: "autoscout24", note: "Tiptronic", addedOn: "2026-12-21" },
     { date: "2026-12", my: 1991, body: "Cabriolet C4", km: 130000, country: "IT", price: 72500, currency: "EUR", seller: "Special Car di Cimicchi Stefano (Villafranca di Verona, VR)", sourceId: "autoscout24", note: "versione italiana, cambio manuale", addedOn: "2026-12-21" },
     { date: "2026-12", my: 1990, body: "Cabriolet C2", km: 224300, country: "BE", price: 88000, currency: "EUR", seller: "n/d", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-2/1990/472854", note: "km originali dichiarati in miglia (139.408 mi)", addedOn: "2026-12-21" },
+    { date: "2026-12", my: 1990, body: "Coupé C4", km: 153400, country: "UK", price: 107638, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-carrera-4/1990/452590", note: "km dichiarati 95.299 miglia", addedOn: "2026-12-23" }
   ],
 
   sources: [
