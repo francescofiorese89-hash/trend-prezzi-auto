@@ -19,7 +19,7 @@ window.CAR_MODELS["porsche-930-turbo-1985-1989"] = {
   },
 
   meta: {
-    lastUpdate: "2026-12-23",
+    lastUpdate: "2026-12-24",
     // Cambi indicativi usati SOLO per la colonna/vista convertita (modificabili dall'interfaccia).
     fx: { EURUSD: 1.15, GBPUSD: 1.30 }
   },
@@ -280,7 +280,8 @@ window.CAR_MODELS["porsche-930-turbo-1985-1989"] = {
     { date: "2026-12", my: 1987, body: "Coupé", km: 52835, country: "NL", price: 199930, currency: "EUR", seller: "Autobedrijf John van der Rijt (dealer)", sourceId: "autoscout24", addedOn: "2026-12-04" },
     { date: "2026-12", my: 1987, body: "Coupé", km: 66000, country: "DE", price: 199000, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-turbo-3-3/1987/442685", note: "numeri di telaio e motore corrispondenti", addedOn: "2026-12-11" },
     { date: "2026-12", my: 1988, body: "Coupé", km: 201750, country: "DE", price: 223450, currency: "EUR", seller: "Porsche Zentrum Karlsruhe (Ettlingen)", sourceId: "autoscout24", note: "stessa auto già registrata a 226.911 €: prezzo ridotto", addedOn: "2026-12-11" },
-    { date: "2026-12", my: 1988, body: "Coupé", km: 190400, country: "DE", price: 97500, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-turbo-3-3/1988/474368", note: "prezzo anomalo, molto sotto il mercato (km elevati, da verificare condizioni)", outlier: true, addedOn: "2026-12-18" }
+    { date: "2026-12", my: 1988, body: "Coupé", km: 190400, country: "DE", price: 97500, currency: "EUR", seller: "dealer", sourceId: "classictrader", url: "https://www.classic-trader.com/it/automobili/listing/porsche/911/911-turbo-3-3/1988/474368", note: "prezzo anomalo, molto sotto il mercato (km elevati, da verificare condizioni)", outlier: true, addedOn: "2026-12-18" },
+    { date: "2026-12", my: 1985, body: "n/d", km: 11900, country: "IT", price: 152000, currency: "EUR", seller: "Ruote Da Sogno Srl (dealer)", sourceId: "autoscout24", note: "km molto bassi (11.933), carrozzeria non indicata; trovata nell'elenco AutoScout24 Porsche 930", addedOn: "2026-12-24" }
   ],
 
   sources: [
